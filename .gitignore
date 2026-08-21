@@ -1,0 +1,55 @@
+# ============================================================================
+# RAW DATA — never committed.
+# The N-SUMHSS 2024 public use file is distributed by SAMHSA and is not
+# redistributed here. See README.md for the download link.
+# ============================================================================
+NSUMHSS_2024_PUF_CSV.csv
+*NSUMHSS*.csv
+*.sav
+*.sas7bdat
+*.dta
+*.xpt
+
+# SAMHSA documentation (redistribution + size)
+N-SUMHSS*.pdf
+*codebook*.pdf
+
+# Local planning / working documents
+EMDR_Plan_and_Prompt.pdf
+
+# ============================================================================
+# GENERATED OUTPUTS — all reproducible by running the notebook.
+# Everything under outputs/ is ignored EXCEPT recode_script.py, the
+# auto-deposited recode specification, which is worth version-controlling.
+#
+# NOTE: the pattern is "outputs/*", NOT "outputs/". Git cannot re-include a
+# file that sits inside a fully excluded directory, so with a trailing slash
+# the negation below would silently fail.
+# ============================================================================
+outputs/*
+!outputs/recode_script.py
+
+# ============================================================================
+# Notebook / editor / OS artifacts
+# ============================================================================
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.DS_Store
+**/.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+
+# Environments (these embed local absolute paths)
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+
+# Misc local artifacts
+*.log
+*.zip
+*.parquet
+*.feather
